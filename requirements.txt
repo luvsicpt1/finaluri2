@@ -1,0 +1,11 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+drf-yasg
+psycopg2-binary
+redis
+celery
+django-redis
+gunicorn
+python-dotenv
+flower
